@@ -2,15 +2,15 @@ Diagramas de Secuencia de las HU de nuestro proyecto:
 
 DS de HU-1:
 
-![WhatsApp_Image_2023-10-16_at_6.52.53_PM](uploads/66ff0c6a0e5eb011597fe20cd0a4c806/WhatsApp_Image_2023-10-16_at_6.52.53_PM.jpeg)
+![WhatsApp Image 2023-10-16 at 6 52 53 PM](https://github.com/Nachops/INF236P201G14/assets/112111234/50a4dbd4-081e-481c-b0e5-9c4425edf339)
 
 DS de HU-2:
 
-![WhatsApp_Image_2023-10-16_at_5.22.11_PM](uploads/927d607403ccdd0534d1bf2313f53370/WhatsApp_Image_2023-10-16_at_5.22.11_PM.jpeg)
+![WhatsApp Image 2023-10-16 at 5 22 11 PM](https://github.com/Nachops/INF236P201G14/assets/112111234/72864280-a3b2-4326-8e68-cfcf9a04ec82)
 
 DS de HU-3:
 
-![WhatsApp_Image_2023-10-16_at_4.20.52_PM](uploads/5f377623fa08568706947b4580fe463e/WhatsApp_Image_2023-10-16_at_4.20.52_PM.jpeg)
+![WhatsApp Image 2023-10-16 at 4 20 52 PM](https://github.com/Nachops/INF236P201G14/assets/112111234/26a11414-53ac-4f09-a449-c84417a7704c)
 
 
 [Volver la Inicio](Proyecto-Software-de-Toma-de-Horas)
