@@ -3,4 +3,4 @@ Los actores relevantes son:
 - Secretaria
 - Paciente
 
-* [Volver al Inicio](Proyecto Software de Toma de Horas)
+* [Volver al Inicio](Proyecto-Software-de-Toma-de-Horas)
