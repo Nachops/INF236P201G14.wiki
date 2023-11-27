@@ -1,5 +1,5 @@
 Aquí se presenta el diagrama de contexto relativo al proyecto:
 
-![Diagrama_de_contexto_nuevo](uploads/1d61e874942d427c443bb0e9635c4fc0/Diagrama_de_contexto_nuevo.jpg)
+![Diagrama de contexto nuevo](https://github.com/Nachops/INF236P201G14/assets/112111234/916b8bd1-8797-4023-8a38-013bcf59db66)
 
 * [Volver al Inicio](Proyecto-Software-de-Toma-de-Horas)
