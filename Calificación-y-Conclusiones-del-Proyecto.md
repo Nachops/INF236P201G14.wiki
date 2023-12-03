@@ -1,5 +1,18 @@
 A continuación se presenta la calificación y conclusiones de este proyecto.
 
-En base a los resultados obtenidos del proyecto, como grupo calificamos este proyecto como un fracaso, debido en gran parte al poco dominio que poseemos de las herramientas solicitadas, provocando que el resultado final sea de baja calidad y poco útil. Además de esto cabe destacar que el tiempo dedicado para el desarrollo del software no fue suficiente para poder lograr los objetivos propuestos en un principio
+Como grupo, nosotros calificamos el resultado de nuestro proyecto como
+un éxito parcial, ya que logramos implementar las dos historias de
+usuario elegidas, pero no pudimos trabajarlas tanto como se quizo.
+Esto se debió al reducido tiempo disponible para el desarrollo de 
+ambas Historias de Usuario, problemas con la conexión a la base de
+datos y tutoriales que presentaron métodos y formatos obsoletos, que 
+finalmente afectaron al desarrollo del proyecto negativamente. A pesar 
+de estos motivos, como grupo logramos parte de los requerimientos de 
+las historias de usuario desarrolladas, por ende concluimos que este
+proyecto fue, aunque parcialmente, un éxito.
+
+Cabe indicar nuestro agradecimiento con el profesor y ayudante que
+nos dieron esta oportunidad para completar esta entrega, a costa de
+su tiempo y benevolencia.
 
 * [volver al Inicio](Proyecto-Software-de-Toma-de-Horas)
