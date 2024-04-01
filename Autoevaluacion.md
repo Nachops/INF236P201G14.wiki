@@ -6,4 +6,5 @@ En cuanto a las oportunidades, nos encontramos en un estado de "Viable", ya que 
 
 En cuanto al software nos encontramos en un estado de "demostrable", ya que la arquitectura ya ha sido seleccionada, la tecnología también a sido seleccionada, las decisiones necesarias sobre como debe ser el sistema ya han sido hechas, y los riesgos asociados a las herramientas propuestas ya han sido asumidos. Por lo que ahora hace falta integrar el sistema con el ambiente para el cual fue hecho, demostrar que este es funcional y útil para la tarea que fue dispuesto, además de dimensionar las presentación del software para los futuros usuarios.
 
-en cuanto al trabajo estamos en un estado de ""
+en cuanto al trabajo estamos en un estado de "bajo control", ya que el trabajo ya fue inicializado, determinando los requisitos y resultados del proyecto. Además ya fue preparado, estimando y aceptando los recursos, riesgos, tareas y criterios necesarios. Y también ya fue empezado ya que hubo trabajo en progreso y las tareas previamente definidas estaban avanzando. Ahora queda determinar que las tareas sean completadas exitosamente, el riesgo sea manejado y tener avances significativos.
+
