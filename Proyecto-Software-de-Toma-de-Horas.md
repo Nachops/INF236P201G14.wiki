@@ -27,4 +27,4 @@ Recursos y otros:
 
 Recursos para Ingeniería de Software:
 
-*[R]()
+*[Retrospectiva](Retrospectiva)
