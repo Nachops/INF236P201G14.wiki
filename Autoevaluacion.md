@@ -4,3 +4,6 @@ En cuanto a los *stakeholders* nos encontramos que el estado actual es de "repre
 
 En cuanto a las oportunidades, nos encontramos en un estado de "Viable", ya que estas ya fueron identificadas, se identificó una solución que cumpla con los requisitos de los *stakeholders* y se estableció el valor que conlleva la solución propuesta, además del impacto de la solución, el valor del sistema y los criterios de aceptación del proyecto que también han sido definidos. Por lo que ahora falta construir la solución como se había planteado, identificar los riesgos que existan y determinar si la solución es viable.
 
+En cuanto al software nos encontramos en un estado de "demostrable", ya que la arquitectura ya ha sido seleccionada, la tecnología también a sido seleccionada, las decisiones necesarias sobre como debe ser el sistema ya han sido hechas, y los riesgos asociados a las herramientas propuestas ya han sido asumidos. Por lo que ahora hace falta integrar el sistema con el ambiente para el cual fue hecho, demostrar que este es funcional y útil para la tarea que fue dispuesto, además de dimensionar las presentación del software para los futuros usuarios.
+
+en cuanto al trabajo estamos en un estado de ""
