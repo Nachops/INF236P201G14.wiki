@@ -24,3 +24,7 @@ Recursos y otros:
 * [Método de prueba H4](Método-de-prueba)
 * [Avances del Proyecto para H5](Avance-Proyecto)
 * [Calificación y conclusiones finales](Calificación-y-Conclusiones-del-Proyecto)
+
+Recursos para Ingeniería de Software:
+
+*[R]()
